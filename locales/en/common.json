@@ -1,172 +1,57 @@
 {
-  "nav": {
-    "skip": "Skip to content",
-    "browse": "Browse",
-    "how": "How it works",
-    "faq": "FAQ",
-    "language": "Language",
-    "menu": "Menu"
-  },
-  "filters": {
-    "all": "All",
-    "featured": "Featured",
-    "priceAsc": "Price, low to high",
-    "priceDesc": "Price, high to low",
-    "rating": "Highest rated",
-    "price": "Price",
-    "anyPrice": "Any price",
-    "date": "Date",
-    "anyDate": "Any date",
-    "clear": "Clear filters",
-    "saved": "Saved"
-  },
-  "card": {
-    "details": "Details",
-    "addCart": "Add to cart",
-    "save": "Save"
-  },
-  "detail": {
-    "reviewsNote": "sample reviews",
-    "action": "Send an inquiry",
-    "close": "Close"
-  },
-  "form": {
-    "title": "Send an inquiry",
-    "name": "Full name",
-    "email": "Email",
-    "phone": "Phone (optional)",
-    "date": "Preferred date (optional)",
-    "message": "Message",
-    "note": "Saved on this device only. Nothing is sent in this demo.",
-    "submit": "Save inquiry",
-    "errName": "Enter your name.",
-    "errEmail": "Enter a valid email address."
-  },
-  "cart": {
-    "open": "Open cart",
-    "title": "Your cart",
-    "demoNote": "Demo checkout. No payment is taken.",
-    "doneTitle": "Demo order saved",
-    "doneBody": "Your demo order was saved in this browser. No payment was taken.",
-    "continue": "Continue browsing",
-    "empty": "Your cart is empty.",
-    "browse": "Browse the catalogue",
-    "total": "Total",
-    "checkout": "Place demo order",
-    "decrease": "Decrease quantity",
-    "increase": "Increase quantity",
-    "remove": "Remove item"
-  },
-  "faq": {
-    "title": "Questions, answered",
-    "items": [
-      {
-        "q": "Are these real providers?",
-        "a": "No. All listings are sample data for demonstration, and reviews are labelled sample."
-      },
-      {
-        "q": "How do I contact a provider?",
-        "a": "Open the listing and use the inquiry form. The message is saved in your browser."
-      },
-      {
-        "q": "What should I include in an inquiry?",
-        "a": "The job, the location, and a date that suits you. The form asks for name and email."
-      },
-      {
-        "q": "Do providers set their own prices?",
-        "a": "Rates shown are demo values set by each sample listing."
-      },
-      {
-        "q": "Can I save a provider for later?",
-        "a": "Yes. Use the heart on any card. Saved providers stay in your browser."
-      },
-      {
-        "q": "Is my inquiry shared with anyone?",
-        "a": "No. Nothing leaves your device in this demo."
-      }
-    ]
-  },
-  "footer": {
-    "demo": "Demo project. Sample data only.",
-    "privacy": "Privacy policy",
-    "terms": "Terms",
-    "demo404": "Demo 404 page"
-  },
-  "legal": {
-    "privacyBody": "This is a demo project. It stores your language choice, favourites, cart and form entries in your browser only. No personal data is sent to any server.",
-    "termsBody": "This is a demo project with sample listings and demo prices. Nothing on this site is a real offer, a real booking or a real purchase."
-  },
-  "states": {
-    "loading": "Loading listings",
-    "emptyTitle": "No results match your filters",
-    "emptyBody": "Try a different search word, or clear the filters to see the full list again.",
-    "emptyAction": "Clear filters",
-    "saveError": "Saving failed. Your browser storage may be full or unavailable.",
-    "savedNote": "Requests saved on this device:"
-  },
-  "cookie": {
-    "title": "Cookies in this demo",
-    "body": "This demo stores preferences in your browser only. Accept to remember your choices on this device.",
-    "accept": "Accept",
-    "decline": "Decline"
-  },
-  "toast": {
-    "addedCart": "Added to cart.",
-    "formSaved": "Saved on this device.",
-    "orderSaved": "Demo order saved."
-  },
-  "notFound": {
-    "title": "This page does not exist",
-    "body": "The link you followed is not part of this demo. Go back to the main page to continue browsing.",
-    "back": "Back to the main page"
-  },
-  "brand": {
-    "name": "NearPro"
-  },
-  "hero": {
-    "badge": "Demo marketplace",
-    "title": "Local help, from people nearby",
-    "subtitle": "Find cleaners, plumbers, tutors and designers in your area. Read sample reviews, compare providers and send an inquiry in a minute.",
-    "cta": "Find a service",
-    "proof": "Sample listings for demonstration. Reviews are labelled sample and inquiries are saved on your device."
-  },
-  "tagline": "The right person for the job is usually nearby. Search, compare, and ask. The rest is a conversation.",
-  "benefits": {
-    "title": "Why this works",
-    "items": [
-      "Providers with profiles",
-      "Sample reviews to read",
-      "Inquiries saved locally"
-    ],
-    "descs": [
-      "Each provider has a profile with services, area and rates.",
-      "Reviews are clearly labelled sample so you can see how ratings will look.",
-      "Your inquiry is stored in your browser and the provider details stay visible."
-    ]
-  },
-  "how": {
-    "title": "How it works",
-    "steps": [
-      "Search your area",
-      "Compare providers",
-      "Send an inquiry"
-    ],
-    "descs": [
-      "Filter by service type and location.",
-      "Open a profile to read the sample reviews and rates.",
-      "Fill in the short form. It is saved on your device."
-    ]
-  },
-  "listings": {
-    "title": "Services near you",
-    "subtitle": "Sample providers. Open a profile to read reviews and send an inquiry.",
-    "searchLabel": "Search listings",
-    "searchPlaceholder": "Search by name, place or keyword",
-    "results": "results"
-  },
-  "final": {
-    "title": "Need a hand this week",
-    "body": "Browse sample providers and send an inquiry. Your message is saved on your device.",
-    "cta": "Find a service"
-  }
+  "meta": {"title": "Khidma — Vetted trades, booked for tomorrow", "description": "Khidma books vetted plumbers, electricians and cleaners in Cairo and Alexandria: fixed callout fees, named tradespeople, and a photo report after every job."},
+  "nav": {"product": "Services", "features": "Vetting", "how": "How it works", "pricing": "Pricing", "faq": "FAQ", "cta": "Book a visit", "menu": "Menu", "close": "Close", "skip": "Skip to content", "lang": "العربية"},
+  "hero": {"eyebrow": "Local services", "title": "A plumber who turns up tomorrow", "subtitle": "Khidma books vetted trades in Cairo and Alexandria. Fixed callout fee, a named person with a photo, and a report of the work before they leave.", "proof": "Same-day slots in 6 areas · Callout from EGP 180 · Pay after the job", "trust": "27,000 jobs booked in the last year", "photoAlt": "A tradesperson fixing a kitchen pipe", "caption": "Ahmed Sobhy, plumber in Maadi"},
+  "book": {"label": "Booking", "title": "Kitchen sink leaking", "when": "Tomorrow, 9:00–11:00", "where": "Maadi, Cairo", "fee": "EGP 180", "feeLabel": "Callout fee", "note": "Parts quoted before fitting. Pay by card or cash after the visit.", "cta": "Confirm booking", "pros": "3 available tomorrow", "list": [
+    {"name": "Ahmed Sobhy", "role": "Plumber · 412 jobs", "rating": "4.9", "photo": "pro-1.jpg"},
+    {"name": "Mostafa Adel", "role": "Plumber · 268 jobs", "rating": "4.8", "photo": "pro-2.jpg"}
+  ]},
+  "services": {"eyebrow": "What we cover", "title": "Six trades, one phone number", "items": [
+    {"name": "Plumbing", "from": "from EGP 180", "photo": "srv-plumbing.jpg"},
+    {"name": "Electrical", "from": "from EGP 220", "photo": "srv-electric.jpg"},
+    {"name": "Cleaning", "from": "from EGP 350", "photo": "srv-clean.jpg"},
+    {"name": "AC service", "from": "from EGP 300", "photo": "srv-ac.jpg"},
+    {"name": "Carpentry", "from": "from EGP 250", "photo": "srv-carpentry.jpg"},
+    {"name": "Pest control", "from": "from EGP 480", "photo": "srv-pest.jpg"}
+  ]},
+  "stats": {"items": [{"value": "94%", "label": "of visits start inside the window"}, {"value": "27,000", "label": "jobs booked in 12 months"}, {"value": "EGP 180", "label": "standard callout fee"}, {"value": "4.8", "label": "average rating after the job"}], "note": "Figures for Cairo and Alexandria, rolling 12 months."},
+  "problem": {"eyebrow": "The old way", "title": "You call four numbers and one answers", "text": "The price is a guess, the time is a promise, and the person who arrives is not the person you spoke to. Khidma writes all of it down first.", "items": [
+    {"title": "The fee is on the screen", "text": "Callout fee, hourly rate and typical parts price before you confirm. No negotiation at the door."},
+    {"title": "You know who is coming", "text": "Name, photo, trade licence number and the last 20 jobs in your area. Same person or a named replacement."},
+    {"title": "Work is photographed", "text": "Before and after photos, the parts used and a 30-day guarantee on the labour, all in your account."}
+  ]},
+  "features": {"eyebrow": "How we vet", "title": "Before anyone gets the app", "items": [
+    {"title": "Licence checked", "text": "Trade licence and ID verified in person at the Cairo or Alexandria office, renewed every year."},
+    {"title": "Two supervised jobs", "text": "Every new trade works two jobs with a senior before taking bookings alone."},
+    {"title": "Rating floor", "text": "Below 4.6 after 40 jobs and the account pauses for retraining. Three bad reports and it closes."},
+    {"title": "Fixed callout fee", "text": "The same fee for the same trade across the city. Travel inside the zone is included."},
+    {"title": "Parts priced up front", "text": "The trade photographs the part and quotes before fitting. You approve in the app, or they leave."},
+    {"title": "30-day labour guarantee", "text": "If the same fault returns inside 30 days, the second visit is free and the first trade sees the report."}
+  ]},
+  "steps": {"eyebrow": "How it works", "title": "Booked tonight, fixed tomorrow", "items": [
+    {"title": "Describe the job", "text": "Pick the trade, add two photos and your address. The fee appears before you confirm."},
+    {"title": "Choose a person and a slot", "text": "See who is free in your area tomorrow, with ratings and the last jobs they did nearby."},
+    {"title": "Approve the parts", "text": "The trade quotes parts in the app. You approve, they fit, and the report lands when they leave."}
+  ]},
+  "social": {"eyebrow": "Customers and trades", "title": "What people say after the visit", "items": [
+    {"quote": "I booked at 11pm and Ahmed was in the kitchen at 9:10 the next morning. The parts quote came before he touched anything.", "name": "Yasmin Kamel", "role": "Homeowner, Maadi", "avatar": "avatar-1.jpg"},
+    {"quote": "My week fills up from the app instead of phone calls. I know the fee before I leave the house, which was never true before.", "name": "Ahmed Sobhy", "role": "Plumber, 412 jobs", "avatar": "avatar-2.jpg"},
+    {"quote": "The AC service report had photos of the filter before and after. My landlord approved the next visit without an argument.", "name": "Hala Rizk", "role": "Tenant, Smouha", "avatar": "avatar-3.jpg"}
+  ]},
+  "pricing": {"eyebrow": "Pricing", "title": "You pay for the job", "subtitle": "Booking is free. Khidma adds 8% to the trade's rate and shows it before you confirm.", "monthly": "Per visit", "yearly": "Home plan", "yearlyNote": "4 visits", "note": "Prices in EGP. Card, wallet or cash after the visit.", "popular": "Most homes pick this", "tiers": [
+    {"name": "Single visit", "desc": "One job, one trade", "priceMonthly": "Free", "priceYearly": "Free", "period": "to book", "features": ["Fixed callout fee", "Named trade", "Photo report", "30-day guarantee"], "cta": "Book a visit"},
+    {"name": "Home plan", "desc": "Four visits a year", "priceMonthly": "EGP 590", "priceYearly": "EGP 1,990", "period": "per year", "features": ["Four callouts included", "Priority slots", "Annual AC service", "Same trade each time", "No booking fee"], "cta": "Start the plan"},
+    {"name": "Buildings", "desc": "For landlords and offices", "priceMonthly": "EGP 2,400", "priceYearly": "EGP 24,000", "period": "per year", "features": ["Ten visits", "One account manager", "Monthly condition report", "Invoice on 30 days"], "cta": "Talk to us"}
+  ]},
+  "faq": {"eyebrow": "FAQ", "title": "Before you book", "items": [
+    {"q": "What if the trade does not arrive?", "a": "You are not charged the callout fee, the trade is suspended for review, and we book the next available person in the same slot where possible."},
+    {"q": "How are parts paid?", "a": "The trade quotes in the app with a photo of the part. You approve, and the amount is added to the same invoice as the labour."},
+    {"q": "Which areas do you cover?", "a": "Maadi, Nasr City, Heliopolis, Zamalek, 6th of October and New Cairo, plus Smouha and Sidi Gaber in Alexandria. The app checks your address before booking."},
+    {"q": "Do you guarantee the work?", "a": "30 days on labour for the same fault. Parts carry the manufacturer's warranty, and the receipt is stored in your account."}
+  ]},
+  "final": {"title": "Book tonight, fixed tomorrow morning", "text": "Describe the job in two minutes. The fee shows before you confirm.", "cta": "Book a visit", "note": "Free to book · Fixed callout fee · Pay after the visit", "photoAlt": "A tradesperson packing tools after a job"},
+  "form": {"label": "Phone or email", "placeholder": "you@email.com", "button": "Book a visit", "errorRequired": "Enter a phone number or email to continue.", "errorEmail": "That does not look like an email or a phone number. Check it and try again.", "success": "Thanks. We will confirm your slot within 15 minutes.", "privacyNote": "We use your contact only to confirm the booking."},
+  "footer": {"tagline": "Vetted trades in Cairo and Alexandria, with the fee written down first.", "product": "Product", "company": "Company", "privacy": "Privacy policy", "terms": "Terms of service", "rights": "All rights reserved.", "privacyText": "This is a demo privacy notice. Khidma shares your address only with the trade assigned to your visit.", "termsText": "This is a demo terms notice. The 30-day guarantee covers labour for the same fault, not new work."},
+  "cookie": {"text": "We use cookies to remember your language and keep you signed in.", "accept": "Accept", "decline": "Decline"},
+  "misc": {"demo": "Demo data", "backTop": "Back to top"}
 }
